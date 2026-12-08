@@ -1,0 +1,20 @@
+# Secrets & local config
+.env
+*.local
+
+# Logs & temporary files
+*.tmp
+*.log
+*.bak
+*.pid
+*.lock
+tmp/
+logs/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+*.swo
+*~
